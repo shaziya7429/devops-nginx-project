@@ -1,1 +1,4 @@
-My DevOps Project - NGINX on AWS
+x
+# DevOps NGINX Project
+
+My DevOps project – NGINX on AWS
